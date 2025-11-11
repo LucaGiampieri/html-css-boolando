@@ -117,39 +117,53 @@ img {
     right: 0;
 }
 
-.card-inside:hover .heart {
+.card-inside .heart:hover {
     color: red;
 }
 
 /* Badges */
 
+.badges {
+    position: absolute;
+    left: 0;
+    bottom: 180px;
+    gap: 10px;
+}
+
 .sale-badge {
     background-color: red;
     padding: 10px;
-    position: absolute;
-    bottom: 150px;
-    left: 0;
+
 }
 
 .sostenibility-badge {
     background-color: green;
     padding: 10px;
-    position: absolute;
-    bottom: 150px;
-    left: 60px;
+
 }
 
-
-/* Debug */
+/* Footer */
 
 footer {
-    height: 100px;
-    background-color: black;
+    background-color: #1A1A1A;
 }
-
 
 .footer-container {
     margin: 0 auto;
     width: 80%;
     justify-content: space-between;
+    padding: 20px 0;
+}
+
+.footer-link-list {
+    padding-top: 10px;
+}
+
+.footer-link-text {
+    font-size: 14px;
+    padding-right: 5px;
+}
+
+.social-list {
+    padding-top: 10px;
 }
