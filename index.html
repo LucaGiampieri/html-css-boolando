@@ -5,34 +5,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Boolando</title>
+    <!-- Embedded CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
-    <div class="header-container">
-        <header>
-            <nav class="nav-container flex">
-                <div class="nav-link">dasd</div>
-                <div class="nav-logo">dasd</div>
-                <div class="nav-profile">asdasd</div>
-            </nav>
-        </header>
-    </div>
+    <!-- Header -->
+    <header class="header">
+        <!-- Navbar -->
+        <nav class="nav-container flex">
+            <!-- Nav Links -->
+            <div class="nav-link">
+                <a class="text-white text-bold" href="#">Donna</a>
+                <a class="text-white text-bold" href="#">Uomo</a>
+                <a class="text-white text-bold" href="#">Bambini</a>
+            </div>
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img class="logo" src="./img/boolean-logo.png" alt="boolean-logo">
+            </div>
+            <!-- Profile section -->
+            <div class="nav-profile">
+                <a class="text-white" href="#"><i class="fa-solid fa-user"></i></a>
+                <a class="text-white" href="#"><i class="fa-regular fa-heart"></i></a>
+                <a class="text-white" href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+            </div>
+        </nav>
+    </header>
     <main>
         <section>
+            <!-- Main container -->
             <div class="main-container flex">
-                <div class="card"></div>
-                <div class="card"></div>
-                <div class="card"></div>
-                <div class="card"></div>
-                <div class="card"></div>
-                <div class="card"></div>
+                <!-- Cards -->
+                <!-- Levi's Sweater First Card -->
+                <div class="card">
+                    <div class="card-inside">
+                        <div class="image-container">
+                            <img class="primary-image" src="./img/1.webp" alt="Levi's First Sweater Image">
+                            <img class="secondary-image" src="./img/1b.webp" alt="Levi's First Sweater Image (2)">
+                        </div>
+                        <a class="heart text-black" href="#">
+                            <i class="fa-sharp fa-solid fa-heart"></i>
+                        </a>
+                        <div class="sale-badge text-white text-bold">-50%</div>
+                        <div class="sostenibility-badge text-white text-bold">Sostenibilità</div>
+                    </div>
+                    <p>Levi's</p>
+                    <h1>RELAXED FIT TEE UNISEX</h1>
+                    <p><Span class="text-red">14,99 &euro;</Span><span class="text-line"> 29,99 &euro;</span></p>
+                </div>
+                <!-- Guess Sweater Card -->
+                <div class="card">
+                    <img src="./img/2.webp" alt="Guess Sweater Image">
+                </div>
+                <!-- Cotton Candy Card -->
+                <div class="card">
+                    <img src="./img/3.webp" alt="Cotton Candy Image">
+                </div>
+                <!-- Levi' Sweater Second Card  -->
+                <div class="card">
+                    <img src="./img/4.webp" alt="Levi's Second Sweater Image">
+                </div>
+                <!-- Maya Deluxe Card -->
+                <div class="card">
+                    <img src="./img/5.webp" alt="Maya Deluxe Image">
+                </div>
+                <!-- Esprit Card -->
+                <div class="card">
+                    <img src="./img/6.webp" alt="Esprit Image">
+                </div>
             </div>
         </section>
     </main>
     <footer>
+        <!-- Footer container -->
         <div class="footer-container flex text-white">
+            <!-- Footer Links -->
             <div class="footer-link">erg</div>
+            <!-- Social -->
             <div class="footer-social">gdgsd</div>
         </div>
     </footer>

@@ -6,55 +6,147 @@
 }
 
 /* Generics */
+body {
+    font-family: Whitney, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
 .flex {
     display: flex;
+}
+
+a {
+    text-decoration: none;
 }
 
 .text-white {
     color: white;
 }
 
-
-
-
-
-
-
-
-
-
-/* Debug */
-
-header {
-    height: 100px;
-    background-color: orange;
+.text-black {
+    color: black;
 }
 
-footer {
-    height: 100px;
-    background-color: black;
+.text-red {
+    color: red;
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.text-line {
+    text-decoration: line-through
+}
+
+h1 {
+    font-size: 20px;
+}
+
+
+/* Header */
+
+.header {
+    background-color: #FF6900;
+    position: sticky;
+    top: 0;
+    z-index: 5;
 }
 
 .nav-container {
     margin: 0 auto;
     width: 80%;
     justify-content: space-between;
+    padding-top: 20px;
+    padding-bottom: 10px;
 }
+
+
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+/* Main Cards sections */
 
 .main-container {
     margin: 0 auto;
     width: 80%;
     flex-wrap: wrap;
     gap: 10px;
+    padding: 40px 0;
 }
 
+/* Card */
+
 .card {
-    height: 200px;
-    width: calc(100% / 3 - 40px / 3);
-    border: 1px solid black;
-    position: relative;
+    width: calc(100% / 3 - 20px / 3);
     cursor: pointer;
+    position: relative;
+    padding-bottom: 20px;
 }
+
+/* Images */
+
+img {
+    max-width: 100%;
+}
+
+.image-container {
+    position: relative;
+}
+
+.secondary-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.image-container:hover .secondary-image {
+    display: block;
+}
+
+/* Heart */
+
+.heart {
+    padding: 10px;
+    background-color: white;
+    position: absolute;
+    font-size: 30px;
+    top: 10px;
+    right: 0;
+}
+
+.card-inside:hover .heart {
+    color: red;
+}
+
+/* Badges */
+
+.sale-badge {
+    background-color: red;
+    padding: 10px;
+    position: absolute;
+    bottom: 150px;
+    left: 0;
+}
+
+.sostenibility-badge {
+    background-color: green;
+    padding: 10px;
+    position: absolute;
+    bottom: 150px;
+    left: 60px;
+}
+
+
+/* Debug */
+
+footer {
+    height: 100px;
+    background-color: black;
+}
+
 
 .footer-container {
     margin: 0 auto;
