@@ -167,3 +167,36 @@ footer {
 .social-list {
     padding-top: 10px;
 }
+
+/* Other page */
+
+.img-container {
+    gap: 20px;
+
+    padding: 50px;
+}
+
+.schedule {
+    border: 2px solid black;
+    flex-basis: 50%;
+}
+
+.img {
+    max-width: 50%;
+}
+
+.border-right {
+    border-right: 2px solid black;
+    ;
+}
+
+.title {
+    font-size: 50px;
+    padding: 50px;
+    text-align: center;
+}
+
+.descriprion {
+    text-align: center;
+    padding: 50px;
+}
