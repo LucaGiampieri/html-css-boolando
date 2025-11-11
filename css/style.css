@@ -1,0 +1,63 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Generics */
+.flex {
+    display: flex;
+}
+
+.text-white {
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+/* Debug */
+
+header {
+    height: 100px;
+    background-color: orange;
+}
+
+footer {
+    height: 100px;
+    background-color: black;
+}
+
+.nav-container {
+    margin: 0 auto;
+    width: 80%;
+    justify-content: space-between;
+}
+
+.main-container {
+    margin: 0 auto;
+    width: 80%;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    height: 200px;
+    width: calc(100% / 3 - 40px / 3);
+    border: 1px solid black;
+    position: relative;
+    cursor: pointer;
+}
+
+.footer-container {
+    margin: 0 auto;
+    width: 80%;
+    justify-content: space-between;
+}
